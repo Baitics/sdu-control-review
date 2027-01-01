@@ -4,8 +4,8 @@
   const page = scriptEl ? scriptEl.dataset.page : 'home';
   const STORE = 'sdu-control-review-v1';
   const THEME_KEY = 'sdu_review_theme_v1';
-  const SALT_B64 = 'i1p750WLeGv4HOXhBEwL2A==';
-  const BUILD_V = 'add11561';
+  const SALT_B64 = 'gJaY6nin4KW7in/VCkokEA==';
+  const BUILD_V = 'e5deb321';
 
   const form = document.getElementById('gate-form');
   const passInput = document.getElementById('gate-pass');
